@@ -1,0 +1,246 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[H.R. 11235 Introduced in House (IH)]
+
+<DOC>
+
+
+
+
+
+
+119th CONGRESS
+  2d Session
+                               H. R. 11235
+
+  To amend chapter 131 of title 5 to require certain restrictions on 
+ stocks for Members of Congress and their spouses and dependents, and 
+                          for other purposes.
+
+
+_______________________________________________________________________
+
+
+                    IN THE HOUSE OF REPRESENTATIVES
+
+                            December 4, 2026
+
+  Mr. Steil (for himself and Mr. Roy) introduced the following bill; 
+which was referred to the Committee on Oversight and Government Reform, 
+  and in addition to the Committees on House Administration, and the 
+ Judiciary, for a period to be subsequently determined by the Speaker, 
+ in each case for consideration of such provisions as fall within the 
+                jurisdiction of the committee concerned
+
+_______________________________________________________________________
+
+                                 A BILL
+
+
+ 
+  To amend chapter 131 of title 5 to require certain restrictions on 
+ stocks for Members of Congress and their spouses and dependents, and 
+                          for other purposes.
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Stop Insider Trading Act''.
+
+SEC. 2. RESTRICTIONS ON COVERED INVESTMENTS.
+
+    (a) Table of Contents.--The table of contents for chapter 131 of 
+title 5, United States Code, is amended by adding at the end the 
+following:
+
+          ``subchapter iv--restrictions on covered investments
+
+``13151. Definitions.
+``13152. Restrictions on covered investments.
+``13153. Enforcement.''.
+    (b) Restrictions.--Chapter 131 of title 5, United States Code, is 
+amended by adding at the end a new subchapter:
+
+          ``SUBCHAPTER IV--RESTRICTIONS ON COVERED INVESTMENTS
+
+``Sec. 13151. Definitions
+    ``In this subchapter:
+            ``(1) Covered individual.--The term `covered individual' 
+        means any of the following:
+                    ``(A) A Member of Congress, as defined in section 
+                13101.
+                    ``(B) A dependent child (as defined in section 
+                13101) or a spouse of a Member of Congress.
+                    ``(C) The President, or the spouse or a dependent 
+                child (as defined in section 13101) of the President.
+                    ``(D) The Vice President, or the spouse or a 
+                dependent child (as defined in section 13101) of the 
+                Vice President.
+                    ``(E) A Supreme Court Justice, or the spouse or a 
+                dependent child (as defined in section 13101) of the 
+                Supreme Court Justice.
+            ``(2) Covered investment.--
+                    ``(A) In general.--The term `covered investment' 
+                means a security issued by a publicly traded company or 
+                any comparable economic interest acquired through 
+                synthetic means, such as the use of a derivative, 
+                including an option, warrant, or other similar means.
+                    ``(B) Exclusion.--The term `covered investment' 
+                does not include--
+                            ``(i) an excepted investment fund (as 
+                        described in section 13104(f)(8));
+                            ``(ii) any other fund that would be an 
+                        excepted investment fund but for the fact that 
+                        the fund does not meet the diversification 
+                        requirement solely because the fund is 
+                        concentrated in--
+                                    ``(I) the United States; or
+                                    ``(II) the State, territory, or 
+                                District of residence of the covered 
+                                individual who owns the fund;
+                            ``(iii) an interest in a small business 
+                        concern as defined under section 3 of the Small 
+                        Business Act (15 U.S.C. 632); or
+                            ``(iv) investments held in a trust if no 
+                        covered individual has any authority over a 
+                        trustee of the trust, including the authority 
+                        to appoint, replace, or direct the actions of 
+                        such a trustee, and the trustee is not the 
+                        spouse, child, parent, or sibling of a Member 
+                        of Congress, President, Vice President, or 
+                        Supreme Court Justice.
+            ``(3) Publicly traded company.--The term `publicly traded 
+        company' means an issuer that has a class of securities 
+        registered under section 12 of the Securities Exchange Act of 
+        1934 (15 U.S.C. 78l).
+            ``(4) Security.--The term `security' has the meaning given 
+        the term in section 3(a) of the Securities Exchange Act of 1934 
+        (15 U.S.C. 78c(a)).
+            ``(5) Supervising ethics office.--The term `supervising 
+        ethics office' has the meaning given the term in section 13101.
+``Sec. 13152. Restrictions on covered investments
+    ``(a) Conduct During Federal Service.--Except as described in 
+subsection (c), no covered individual may purchase a covered 
+investment.
+    ``(b) Advanced Notice Requirement.--
+            ``(1) In general.--No covered individual shall sell a 
+        covered investment, unless a notice of intent to sell the 
+        covered investment is made by the Member of Congress, 
+        President, Vice President, or Supreme Court Justice and 
+        publicly disclosed at least 7 calendar days, and no more than 
+        14 calendar days, prior to the sale in accordance with the 
+        requirements of this subsection.
+            ``(2) Contents of notice.--The notice under paragraph (1) 
+        shall include the following:
+                    ``(A) The projected date of sale of a covered 
+                investment.
+                    ``(B) A description of such sale.
+                    ``(C) The number of shares in such sale.
+            ``(3) Withdrawal.--The notice under paragraph (1) shall be 
+        withdrawn by the Member of Congress, President, Vice President, 
+        or Supreme Court Justice who filed it, prior to the close of 
+        the expiration of the notice, if the covered individual 
+        determines not to sell the covered investment.
+            ``(4) Filing.--A Member of Congress, President, Vice 
+        President, or Supreme Court Justice shall file the notice under 
+        paragraph (1) for each intended sale by the Member, President, 
+        Vice President, or Supreme Court Justice, or the spouse or 
+        dependent child of the Member, President, Vice President, or 
+        Supreme Court Justice, with--
+                    ``(A) the Clerk of the House of Representatives, in 
+                the case of a Representative in Congress, a Delegate to 
+                Congress, or the Resident Commissioner from Puerto 
+                Rico;
+                    ``(B) the Secretary of the Senate, in the case of a 
+                Senator;
+                    ``(C) the Director of the Office of Government 
+                Ethics, in the case of the President or Vice President; 
+                or
+                    ``(D) the Judicial Conference of the United States, 
+                in the case of a Supreme Court Justice.
+            ``(5) Publication.--The notice under paragraph (1) and the 
+        withdrawal under paragraph (3) shall, upon receipt, be made 
+        publicly available on a website controlled by the Clerk of the 
+        House of Representatives, the Secretary of the Senate, the 
+        Director of the Office of Government Ethics, or the Judicial 
+        Conference of the United States, as applicable.
+    ``(c) Exceptions.--
+            ``(1) Occupational exception.--Notwithstanding subsections 
+        (a) and (b), a spouse or dependent child of a Member of 
+        Congress, President, Vice President, or Supreme Court Justice 
+        may trade any covered investment if such covered investment 
+        is--
+                    ``(A) not owned by a covered individual and if such 
+                trade is performed as a function of the primary 
+                occupation of the spouse or dependent child; or
+                    ``(B) made as a part of compensation from an 
+                employer of such individual or in furtherance of any 
+                fiduciary or occupational obligations of such 
+                individual.
+            ``(2) Dividend reinvestments exception.--The requirements 
+        of subsection (a) shall not apply to a covered individual with 
+        respect to a transaction for the purpose of reinvesting 
+        dividends received from a covered investment into the same 
+        covered investment automatically or without delay.
+``Sec. 13153. Enforcement
+    ``(a) In General.--Any covered individual who violates the 
+restrictions in section 13152 with respect to a covered investment, 
+shall, at the direction of the supervising ethics office--
+            ``(1) incur a fee, as calculated in subsection (b), to be 
+        paid by the Member of Congress, President, Vice President, or 
+        Supreme Court Justice who--
+                    ``(A) caused the violation; or
+                    ``(B) is the spouse or parent of a covered 
+                individual described in paragraph (1) who caused the 
+                violation; and
+            ``(2) in the case of a purchase of a covered investment, be 
+        required to sell a covered investment purchased in violation of 
+        section 13152(a).
+    ``(b) Calculation of Fees.--The fee required under subsection (a) 
+shall be equal to the sum of--
+            ``(1) $2,000 or ten percent of the value of the transaction 
+        in the covered investment which violates section 13152, 
+        whichever is greater; and
+            ``(2) the net gain realized, if any, from the covered 
+        investment during the period beginning on the most recent date 
+        on which the individual became a covered individual and ending 
+        on the date of disposition of the covered investment, as 
+        determined by the supervising ethics office.
+    ``(c) Payment Restrictions.--A Member of Congress, President, Vice 
+President, or Supreme Court Justice may not pay any of the fees under 
+this section by using amounts from the following sources:
+            ``(1) The Members' Representational Allowance.
+            ``(2) The Senators' Official Personnel and Office Expense 
+        Account.
+            ``(3) Any contribution (as defined in section 301(8) of the 
+        Federal Election Campaign Act of 1971 (52 U.S.C. 30101(8))) 
+        accepted as a candidate, including with respect to any 
+        contribution accepted by the principal campaign committee or an 
+        authorized committee of the candidate (as such terms are 
+        defined in section 301 of such Act), and any other donation 
+        received as support for activities of the individual as a 
+        holder of Federal office.
+            ``(4) Any other source of funds, other than a salary, 
+        available to such individual through employment or service in 
+        the Federal Government.
+    ``(d) Miscellaneous Receipts.--Any amounts collected in fees 
+authorized by this section shall be deposited in the general fund of 
+the Treasury as miscellaneous receipts in accordance with section 
+3302(b) of title 31.
+    ``(e) Referral.--The supervising ethics office has the authority to 
+refer a former Member of Congress, President, Vice President, or 
+Supreme Court Justice to the Department of Justice and section 13106 
+shall be applied in the same manner and to the same extent as a 
+violation under such section if such former Member, President, Vice 
+President, or Supreme Court Justice resigns or retires before paying 
+the fee under this section.
+    ``(f) Interpretative Guidance.--Each supervising ethics office may 
+issue interpretative guidance on this subchapter and in issuing such 
+guidance, may consider mitigating or aggravating circumstances.''.
+    (c) Effective Date.--This section and the amendments made by this 
+section shall take effect on the date that is 180 days after the date 
+of enactment of this Act.
+                                 <all>

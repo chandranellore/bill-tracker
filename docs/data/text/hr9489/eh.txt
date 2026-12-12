@@ -1,0 +1,129 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[H.R. 9489 Engrossed in House (EH)]
+
+<DOC>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+119th CONGRESS
+  2d Session
+                                H. R. 9489
+
+_______________________________________________________________________
+
+                                 AN ACT
+
+
+ 
+ To amend the Internal Revenue Code of 1986 to extend the time period 
+   for the contribution of military death benefits to Roth IRAs and 
+                 Coverdell education savings accounts.
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``GRACE for Military Survivors Act''.
+
+SEC. 2. EXTENSION OF TIME PERIOD FOR CONTRIBUTION OF MILITARY DEATH 
+              BENEFITS TO ROTH IRAS AND COVERDELL EDUCATION SAVINGS 
+              ACCOUNTS.
+
+    (a) In General.--Sections 408A(e)(2)(A) and 530(d)(9)(A) of the 
+Internal Revenue Code of 1986 are each amended by striking ``before the 
+end of the 1-year period'' and inserting ``during the 3-year period''.
+    (b) Conforming Amendments.--
+            (1) Section 408A(e)(2)(A) of such Code is amended--
+                    (A) in clause (i), by striking ``the sum of the 
+                amounts received during such period by such individual 
+                under such sections with respect to such person'' and 
+                inserting ``such amount'', and
+                    (B) in clause (ii), by striking ``the amounts so 
+                received which were contributed'' and inserting ``so 
+                much of such amount as was contributed''.
+            (2) Section 530(d)(9)(A)(i) of such Code is amended--
+                    (A) in clause (i), by striking ``the sum of the 
+                amounts received during such period by such contributor 
+                under such sections with respect to such person'' and 
+                inserting ``such amount'', and
+                    (B) in clause (ii), by striking ``the amounts so 
+                received which were contributed'' and inserting ``so 
+                much of such amount as was contributed''.
+    (c) Effective Date.--The amendments made by this section shall 
+apply to amounts received under section 1477 of title 10, United States 
+Code, or section 1967 of title 38 of such Code, on or after the date of 
+the enactment of this Act.
+    (d) Transition Rule.--
+            (1) In general.--In the case of any amount received under 
+        section 1477 of title 10, United States Code, or section 1967 
+        of title 38 of such Code, on or after October 7, 2001, and 
+        before the date of the enactment of this Act, sections 
+        408A(e)(2)(A) and 530(d)(9)(A) of the Internal Revenue Code of 
+        1986 shall be applied--
+                    (A) by treating the transition contribution period 
+                as an additional period described in such sections (as 
+                amended by this section) with respect to such amount, 
+                and
+                    (B) by appropriately reducing the amount allowed to 
+                be treated as a qualified rollover contribution by 
+                reason of subparagraph (A) by any contributions (made 
+                during the 1-year period described in such sections (as 
+                in effect before the amendments made by this section)) 
+                which were treated as qualified rollover contributions 
+                under such sections with respect to such amount 
+                received.
+            (2) Transition contribution period.--For purposes of this 
+        subsection, the term ``transition contribution period'' means, 
+        with respect to any amount received, the period beginning on 
+        the date of the enactment of this Act and ending on the later 
+        of--
+                    (A) the date which is 3 years after the date on 
+                which such amount is so received, or
+                    (B) the date which is 1 year after the date of the 
+                enactment of this Act.
+
+            Passed the House of Representatives December 8, 2026.
+
+            Attest:
+
+                                                                 Clerk.
+119th CONGRESS
+
+  2d Session
+
+                               H. R. 9489
+
+_______________________________________________________________________
+
+                                 AN ACT
+
+ To amend the Internal Revenue Code of 1986 to extend the time period 
+   for the contribution of military death benefits to Roth IRAs and 
+                 Coverdell education savings accounts.

@@ -1,0 +1,209 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[S. 1735 Reported in Senate (RS)]
+
+<DOC>
+
+
+
+
+
+                                                       Calendar No. 769
+119th CONGRESS
+  2d Session
+                                S. 1735
+
+  To require certain agencies to include a page on the website of the 
+    agency relating to permit applications, and for other purposes.
+
+
+_______________________________________________________________________
+
+
+                   IN THE SENATE OF THE UNITED STATES
+
+                              May 13, 2025
+
+Mr. Scott of Florida (for himself, Ms. Ernst, Mr. Tillis, Mr. Sullivan, 
+Mr. Justice, Mr. Sheehy, and Mrs. Britt) introduced the following bill; 
+which was read twice and referred to the Committee on Homeland Security 
+                        and Governmental Affairs
+
+                            December 7, 2026
+
+                Reported by Mr. Paul, with an amendment
+ [Strike out all after the enacting clause and insert the part printed 
+                               in italic]
+
+_______________________________________________________________________
+
+                                 A BILL
+
+
+ 
+  To require certain agencies to include a page on the website of the 
+    agency relating to permit applications, and for other purposes.
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+<DELETED>SECTION 1. SHORT TITLE.</DELETED>
+
+<DELETED>    This Act may be cited as the ``Permitting Transparency and 
+Accountability Act''.</DELETED>
+
+<DELETED>SEC. 2. PERMIT APPLICATION STATUS.</DELETED>
+
+<DELETED>    (a) Definitions.--In this section:</DELETED>
+        <DELETED>    (1) Agency.--The term ``agency'' has the meaning 
+        given the term in section 551 of title 5, United States 
+        Code.</DELETED>
+        <DELETED>    (2) Covered agency.--The term ``covered agency'' 
+        means an agency that issues permits.</DELETED>
+        <DELETED>    (3) Permit.--The term ``permit'' has the meaning 
+        given the term ``license'' in section 551 of title 5, United 
+        States Code.</DELETED>
+        <DELETED>    (4) Reviewing agency.--The term ``reviewing 
+        agency'' means an agency that, with respect to a permit--
+        </DELETED>
+                <DELETED>    (A) does not issue the permit; 
+                and</DELETED>
+                <DELETED>    (B)(i) reviews the application for the 
+                permit; or</DELETED>
+                <DELETED>    (ii) engages in any step of the process 
+                relating to the issuance of the permit.</DELETED>
+<DELETED>    (b) Requirement.--</DELETED>
+        <DELETED>    (1) In general.--The head of each covered agency 
+        shall include on the website of the covered agency a webpage 
+        that displays information relating to the status of an 
+        application for a permit issued by the covered 
+        agency.</DELETED>
+        <DELETED>    (2) Required information.--The information 
+        included on a webpage developed under paragraph (1) shall 
+        include, with respect to an application for a permit issued by 
+        a covered agency--</DELETED>
+                <DELETED>    (A) a description of the stages completed 
+                by the covered agency or any reviewing agency in the 
+                application review process;</DELETED>
+                <DELETED>    (B) the duration in number of days of each 
+                stage described in subparagraph (A);</DELETED>
+                <DELETED>    (C) the status of the application, 
+                including the duration in number of days the 
+                application has remained at the current stage of the 
+                application review process;</DELETED>
+                <DELETED>    (D) contact information for each 
+                individual reviewing the application within the covered 
+                agency or any reviewing agency;</DELETED>
+                <DELETED>    (E) a description of the stages in the 
+                application review process required to be completed 
+                before the covered agency makes a determination with 
+                respect to the application; and</DELETED>
+                <DELETED>    (F) an estimated timeline for a 
+                determination with respect to the 
+                application.</DELETED>
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Permitting Transparency and 
+Accountability Act''.
+
+SEC. 2. PERMIT APPLICATION STATUS.
+
+    (a) Definitions.--In this section:
+            (1) Agency.--The term ``agency'' has the meaning given the 
+        term in section 551 of title 5, United States Code.
+            (2) Applicant.--The term ``applicant'' means a person that 
+        submits an application for a permit issued by a covered agency.
+            (3) Authorized representative.--The term ``authorized 
+        representative'' means a person designated in writing by an 
+        applicant to access information relating to the permit 
+        application of the applicant.
+            (4) Covered agency.--The term ``covered agency'' means an 
+        agency that issues permits.
+            (5) Permit.--The term ``permit'' has the meaning given the 
+        term ``license'' in section 551 of title 5, United States Code.
+            (6) Reviewing agency.--The term ``reviewing agency'' means 
+        an agency that, with respect to a permit--
+                    (A) does not issue the permit; and
+                    (B) reviews the application for the permit or 
+                engages in any step of the process relating to the 
+                issuance of the permit.
+    (b) Requirement.--
+            (1) In general.--The head of each covered agency shall 
+        include on the website of the covered agency a webpage that 
+        displays information to an applicant and any authorized 
+        representative of the applicant relating to the status of an 
+        application for a permit issued by the covered agency.
+            (2) Required information.--The information included on a 
+        webpage developed under paragraph (1) shall include, with 
+        respect to an application for a permit issued by a covered 
+        agency--
+                    (A) a description of the stages completed by the 
+                covered agency or any reviewing agency in the 
+                application review process;
+                    (B) the duration in number of days of each stage 
+                described in subparagraph (A);
+                    (C) the status of the application, including the 
+                duration in number of days the application has remained 
+                at the current stage of the application review process;
+                    (D) contact information for each individual 
+                reviewing the application within the covered agency or 
+                any reviewing agency;
+                    (E) a description of the stages in the application 
+                review process required to be completed before the 
+                covered agency makes a determination with respect to 
+                the application; and
+                    (F) an estimated timeline for a determination with 
+                respect to the application.
+    (c) Safeguarding of Applicant Information.--
+            (1) Secure access.--The head of each covered agency shall 
+        ensure that the information described in subsection (b) 
+        relating to a specific application is accessible only to the 
+        applicant and any authorized representative of the applicant 
+        through a secure, authenticated log-in.
+            (2) Protection of identifiers and credentials.--The head of 
+        each covered agency shall protect from unauthorized access or 
+        disclosure any application identifier, permit number, log-in 
+        credential, or other information that could be used to access, 
+        identify, or track a specific application.
+            (3) Prohibition on disclosure enabling influence.--Subject 
+        to any other applicable Federal law, the head of a covered 
+        agency may not make available to the public or disclose to any 
+        person other than the applicant and any authorized 
+        representative of the applicant--
+                    (A) the information described in subsection (b); or
+                    (B) the identity of an applicant.
+            (4) Security safeguards.--The head of a covered agency 
+        shall carry out this section consistent with--
+                    (A) section 552a of title 5, United States Code; 
+                and
+                    (B) subchapter II of chapter 35 of title 44, United 
+                States Code.
+            (5) No influence on determination.--Nothing in this section 
+        may be construed to permit a covered agency to disclose 
+        information in a manner that could enable a person other than 
+        an official responsible for reviewing an application to 
+        influence the determination with respect to the application.
+    (d) No Additional Funds.--No additional funds are authorized to be 
+appropriated to carry out this Act.
+                                                       Calendar No. 769
+
+119th CONGRESS
+
+  2d Session
+
+                                S. 1735
+
+_______________________________________________________________________
+
+                                 A BILL
+
+  To require certain agencies to include a page on the website of the 
+    agency relating to permit applications, and for other purposes.
+
+_______________________________________________________________________
+
+                            December 7, 2026
+
+                       Reported with an amendment

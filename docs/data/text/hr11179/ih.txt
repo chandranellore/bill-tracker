@@ -1,0 +1,289 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[H.R. 11179 Introduced in House (IH)]
+
+<DOC>
+
+
+
+
+
+
+119th CONGRESS
+  2d Session
+                               H. R. 11179
+
+    To require State regulatory authorities to submit to the Energy 
+Information Administration data and other relevant information on grid 
+                  utilization, and for other purposes.
+
+
+_______________________________________________________________________
+
+
+                    IN THE HOUSE OF REPRESENTATIVES
+
+                            December 1, 2026
+
+    Mr. Krishnamoorthi (for himself and Mr. Casten) introduced the 
+   following bill; which was referred to the Committee on Energy and 
+                                Commerce
+
+_______________________________________________________________________
+
+                                 A BILL
+
+
+ 
+    To require State regulatory authorities to submit to the Energy 
+Information Administration data and other relevant information on grid 
+                  utilization, and for other purposes.
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Affordable Energy Now Act''.
+
+SEC. 2. GRID UTILIZATION DATA.
+
+    (a) Initial Submissions.--
+            (1) In general.--Not later than 18 months after the date of 
+        enactment of this Act, each State regulatory authority shall 
+        submit to the Energy Information Administration--
+                    (A) grid utilization data, aggregated to the extent 
+                necessary to protect confidential information, with 
+                respect to State regulated electric utilities for which 
+                it has ratemaking authority; and
+                    (B) other relevant information on measures that may 
+                be implemented by such State regulated electric 
+                utilities to increase utilization of existing 
+                distribution and transmission capacity.
+            (2) Inclusions.--A submission of data and other relevant 
+        information by a State regulatory authority under paragraph 
+        (1)--
+                    (A) may include, with respect to State regulated 
+                electric utilities for which it has ratemaking 
+                authority--
+                            (i) the ratio of distribution system peak 
+                        load to total distribution electric grid 
+                        capacity;
+                            (ii) the ratio of average distribution 
+                        system load to total deliverable distribution 
+                        system capacity, over a period of time 
+                        determined by the Administrator, as an 
+                        indicator of off peak load-hosting capacity;
+                            (iii) the percentage of kilowatt-hours of 
+                        electricity lost during the distribution 
+                        process or by the distribution system;
+                            (iv) the location of constrained 
+                        distribution areas with sufficient detail to 
+                        allow the Administrator to identify locations 
+                        where new capacity and distributed resources 
+                        could benefit the constrained distribution 
+                        area;
+                            (v) an evaluation of distribution system 
+                        performance at system peaks;
+                            (vi) to the extent available to the State 
+                        regulatory authority, the ratio of transmission 
+                        system peak load to total transmission 
+                        capacity; or
+                            (vii) to the extent available to the State 
+                        regulatory authority, an evaluation of 
+                        transmission system performance at peaks; and
+                    (B) shall include, with respect to State regulated 
+                electric utilities for which it has ratemaking 
+                authority, any other grid utilization data or other 
+                relevant information, or analysis of such data or 
+                information, specified by the Administrator in the 
+                guidance issued and updated under paragraph (3).
+            (3) Guidance.--
+                    (A) Initial issuance.--Not later than 12 months 
+                after the date of enactment of this Act, the 
+                Administrator, in consultation with the Secretary of 
+                Energy and the National Laboratories, shall issue 
+                guidance on submissions of data and other relevant 
+                information under this subsection, including guidance 
+                specifying--
+                            (i) the data and other relevant information 
+                        required under paragraph (2)(B);
+                            (ii) the definitions relating to, and 
+                        methodologies for calculating, the data and 
+                        other relevant information described in 
+                        paragraph (2)(A), including the period of time 
+                        determined under paragraph (2)(A)(ii), for 
+                        State regulatory authorities that elect to 
+                        submit such data and other relevant 
+                        information; and
+                            (iii) a standardized format for submissions 
+                        of data and other relevant information under 
+                        this section.
+                    (B) Updates.--Not later than 66 months after the 
+                date of enactment of this Act, and at least once every 
+                60 months thereafter, the Administrator shall update 
+                the guidance issued under subparagraph (A) as the 
+                Administrator determines appropriate.
+    (b) Subsequent Submissions.--Not later than 78 months after the 
+date of enactment of this Act, and at least once every 60 months 
+thereafter, each State regulatory authority shall submit to the Energy 
+Information Administration updated data and other relevant information 
+described in subsection (a) with respect to State regulated electric 
+utilities for which it has ratemaking authority and information on what 
+measures the State regulatory authority and relevant State regulated 
+electric utilities have implemented to improve grid utilization since 
+the previous submission of such data and other relevant information.
+    (c) EIA Assessment and Recommended Utilization Targets.--Not later 
+than 6 months after receiving a submission of data and other relevant 
+information from a State regulatory authority under subsection (a) or 
+subsection (b), the Administrator, in consultation with the National 
+Laboratories, shall--
+            (1) conduct an assessment of the data and other relevant 
+        information so submitted, including, as the Administrator 
+        determines appropriate, by comparing such data and other 
+        relevant information to benchmark levels of grid utilization 
+        that the Administrator determines appropriate; and
+            (2) provide a report to such State regulatory authority 
+        that includes--
+                    (A) an analysis of the results of such assessment;
+                    (B) voluntary recommended targets of increased 
+                distribution or transmission utilization, based on such 
+                analysis;
+                    (C) recommendations for technologies and other 
+                measures that may be used or taken by State regulated 
+                electric utilities with respect to which such State 
+                regulatory authority has ratemaking authority to 
+                improve grid utilization, including the use of cost 
+                effective non-wires alternatives, such as distributed 
+                energy resources and other distributed energy 
+                generation or aggregations thereof, energy storage, 
+                load flexibility, and energy efficiency, and customer-
+                owned or customer-financed capacity resources; and
+                    (D) a suggested timeline for implementing such 
+                measures.
+    (d) Data Confidentiality.--In submitting data and other relevant 
+information pursuant to this Act, a State regulatory authority shall 
+protect ratepayer confidentiality in accordance with any applicable 
+State law.
+    (e) Reports to FERC.--The Administrator shall submit to the 
+Commission a report that summarizes the findings of the reports 
+provided under subsection (c)--
+            (1) not later than 30 months after the date of enactment of 
+        this Act; and
+            (2) not later than 90 months after the date of enactment of 
+        this Act and at least once every 60 months thereafter.
+    (f) Definitions.--In this section:
+            (1) Administrator.--The term ``Administrator'' means the 
+        Administrator of the Energy Information Administration.
+            (2) Commission.--The term ``Commission'' means the Federal 
+        Energy Regulatory Commission.
+            (3) National laboratory.--The term ``National Laboratory'' 
+        has the meaning given such term in section 2 of the Energy 
+        Policy Act of 2005 (42 U.S.C. 15801).
+            (4) State regulatory authority.--The term ``State 
+        regulatory authority'' has the meaning given such term in 
+        section 3(17) of the Public Utility Regulatory Policies Act of 
+        1978 (16 U.S.C. 2602(17)).
+            (5) State regulated electric utility.--The term ``State 
+        regulated electric utility'' has the meaning given such term in 
+        section 3(18) of the Public Utility Regulatory Policies Act of 
+        1978 (16 U.S.C. 2602(18)).
+
+SEC. 3. TRANSMISSION GRID UTILIZATION IN PLANNING AND APPROVAL.
+
+    Part II of the Federal Power Act (16 U.S.C. 824 et seq.) is amended 
+by adding at the end the following:
+
+``SEC. 224. TRANSMISSION GRID UTILIZATION IN PLANNING AND APPROVAL.
+
+    ``(a) Definitions.--In this section:
+            ``(1) Administrator.--The term `Administrator' means the 
+        Administrator of the Energy Information Administration.
+            ``(2) Bulk-power system; reliable operation.--The terms 
+        `bulk-power system' and `reliable operation' have the meaning 
+        given such terms in section 215.
+            ``(3) Transmission grid utilization metrics.--The term 
+        `transmission grid utilization metrics' means standardized, 
+        quantitative measures of the extent to which existing 
+        transmission facilities are used relative to their operational 
+        capacity, including, as appropriate--
+                    ``(A) average-to-peak load ratios;
+                    ``(B) transmission congestion frequency and 
+                magnitude;
+                    ``(C) curtailment attributable to transmission 
+                constraints; and
+                    ``(D) such other measures of electric system grid 
+                utilization as the Commission determines appropriate.
+    ``(b) Establishment and Publication.--
+            ``(1) In general.--
+                    ``(A) Establishment.--Not later than 6 months after 
+                the Commission receives the first report under section 
+                2(e) of the Affordable Energy Now Act, the Commission 
+                shall establish transmission grid utilization metrics 
+                for the bulk-power system.
+                    ``(B) Revision.--Not later than 12 months after the 
+                Commission receives any subsequent report under section 
+                2(e) of the Affordable Energy Now Act, the Commission 
+                shall review and revise, as the Commission determines 
+                appropriate, the transmission grid utilization metrics 
+                for the bulk-power system established under 
+                subparagraph (A).
+            ``(2) Publication.--Not later than 12 months after the 
+        Commission establishes or revises transmission grid utilization 
+        metrics under this subsection, the Administrator shall, to the 
+        maximum extent practicable, publish data on bulk-power system 
+        performance, as measured by the transmission grid utilization 
+        metrics established or revised under this subsection, on a 
+        regional basis, consistent with the protection of confidential 
+        and security-sensitive information.
+            ``(3) Consideration of reports.--Notwithstanding any other 
+        provision of law, the Commission may consider the reports 
+        submitted to the Commission by the Administrator under section 
+        2(e) of the Affordable Energy Now Act in transmission planning, 
+        as the Commission determines appropriate.
+    ``(c) Consideration in Commission Actions.--
+            ``(1) In general.--Beginning on the date on which the 
+        Commission establishes transmission grid utilization metrics 
+        under subsection (b)(1)(A), in carrying out this part, 
+        including sections 205, 206, and 216, the Commission shall--
+                    ``(A) evaluate transmission grid utilization 
+                metrics for the relevant planning region when 
+                accepting, approving, or ordering any function, rule, 
+                order, tariff, rate schedule, or agreement that would 
+                result in the construction or material expansion of 
+                facilities in such region for the transmission of 
+                electric energy in interstate commerce; and
+                    ``(B) ensure that any such acceptance, approval, or 
+                order is supported by a determination by the Commission 
+                that is based on substantial evidence that--
+                            ``(i) the proposed facilities are necessary 
+                        to address identified transmission constraints 
+                        or reliability needs; and
+                            ``(ii) the proposed facilities, which may 
+                        incorporate operational, market, or non-wires 
+                        alternatives, including demand-side resources, 
+                        energy storage, advanced transmission 
+                        technologies, or changes in system operation, 
+                        represent a cost-effective solution to address 
+                        such transmission constraints or reliability 
+                        needs, taking into account the persistent 
+                        underutilization, if any, of existing 
+                        facilities in the region.
+            ``(2) Opportunity for demonstration.--The Commission shall 
+        provide the relevant applicant reasonable opportunity to submit 
+        information or other evidence prior to making a determination 
+        under paragraph (1)(B).
+    ``(d) Integration Into Regional and Interregional Planning.--Not 
+later than 24 months after the date on which the Commission establishes 
+transmission grid utilization metrics under subsection (b)(1)(A), the 
+Commission shall require each public utility, regional transmission 
+organization, and independent system operator to incorporate such 
+transmission grid utilization metrics into regional and interregional 
+transmission planning processes, as applicable, including the 
+identification and evaluation of transmission needs and alternatives.
+    ``(e) Transparency.--The Commission shall ensure that transmission 
+grid utilization metrics used pursuant to this section are made 
+publicly available in a standardized format, to the extent consistent 
+with applicable law.''.
+                                 <all>

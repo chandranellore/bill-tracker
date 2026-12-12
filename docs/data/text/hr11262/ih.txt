@@ -1,0 +1,90 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[H.R. 11262 Introduced in House (IH)]
+
+<DOC>
+
+
+
+
+
+
+119th CONGRESS
+  2d Session
+                               H. R. 11262
+
+To require stringent oversight of the nuclear projects and initiatives 
+of the Export-Import Bank of the United States, and for other purposes.
+
+
+_______________________________________________________________________
+
+
+                    IN THE HOUSE OF REPRESENTATIVES
+
+                            December 8, 2026
+
+ Mr. Sherman introduced the following bill; which was referred to the 
+                    Committee on Financial Services
+
+_______________________________________________________________________
+
+                                 A BILL
+
+
+ 
+To require stringent oversight of the nuclear projects and initiatives 
+of the Export-Import Bank of the United States, and for other purposes.
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Nuclear Nonproliferation Improvement 
+Act''.
+
+SEC. 2. REQUIREMENT FOR GOVERNMENT ACCOUNTABILITY OFFICE REPORT ON 
+              CERTAIN NUCLEAR PROJECTS.
+
+    Section 2(b)(4) of the Export-Import Bank Act of 1945 (12 U.S.C. 
+635(b)(4)) is amended by redesignating subparagraph (F) as subparagraph 
+(G) and inserting after subparagraph (E) the following:
+    ``(F)(i) The Bank shall notify the Comptroller General of the 
+United States upon receipt of an application for a covered nuclear 
+project.
+    ``(ii) Not later than 180 days after receiving a notification from 
+the Bank under clause (i) with respect to a covered nuclear project, 
+the Comptroller General shall submit to the Bank and the appropriate 
+congressional committees a report analyzing the nuclear 
+nonproliferation risks and safeguards associated with the country to 
+which technology, fuel, equipment, materials, or goods or services are 
+to be exported under the project.
+    ``(iii) The Bank may use a report submitted under clause (ii) in 
+the due diligence and underwriting process of the Bank.
+    ``(iv) In this subparagraph:
+            ``(I) The term `appropriate congressional committees' 
+        means--
+                    ``(aa) the Committee on Banking, Housing, and Urban 
+                Affairs and the Committee on Foreign Relations of the 
+                Senate; and
+                    ``(bb) the Committee on Financial Services and the 
+                Committee on Foreign Affairs of the House of 
+                Representatives.
+            ``(II) The term `covered nuclear project' means a project--
+                    ``(aa) for the export of technology, fuel, 
+                equipment, materials, or goods or services to be used 
+                in connection with nuclear power, enrichment, 
+                reprocessing, or research;
+                    ``(bb) for which a loan, financial guarantee, 
+                general guarantee, insurance facility, or combination 
+                thereof from the Bank is sought; and
+                    ``(cc) with respect to which the submission of an 
+                environmental and social impact assessment is required 
+                pursuant to the policies of the Bank.
+    ``(v) Nothing in this subparagraph shall be construed to require 
+the Bank to delay consideration or approval of an application for a 
+covered nuclear project due to the unavailability of a report described 
+under clause (ii).''.
+                                 <all>

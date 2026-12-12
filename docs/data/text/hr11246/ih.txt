@@ -1,0 +1,213 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[H.R. 11246 Introduced in House (IH)]
+
+<DOC>
+
+
+
+
+
+
+119th CONGRESS
+  2d Session
+                               H. R. 11246
+
+ To direct the Secretary of Veterans Affairs, in conjunction with the 
+  Secretary of Defense, to enter into an agreement for a study on the 
+ prevalence and mortality of cancers among certain veterans who served 
+        as nuclear weapons technicians, and for other purposes.
+
+
+_______________________________________________________________________
+
+
+                    IN THE HOUSE OF REPRESENTATIVES
+
+                            December 8, 2026
+
+Mr. Bergman (for himself and Ms. Titus) introduced the following bill; 
+   which was referred to the Committee on Veterans' Affairs, and in 
+    addition to the Committee on Armed Services, for a period to be 
+subsequently determined by the Speaker, in each case for consideration 
+  of such provisions as fall within the jurisdiction of the committee 
+                               concerned
+
+_______________________________________________________________________
+
+                                 A BILL
+
+
+ 
+ To direct the Secretary of Veterans Affairs, in conjunction with the 
+  Secretary of Defense, to enter into an agreement for a study on the 
+ prevalence and mortality of cancers among certain veterans who served 
+        as nuclear weapons technicians, and for other purposes.
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Nuclear Weapons Technicians Exposure 
+and Cancer Harm Study Act'' or the ``Nuclear Weapons TECHS Act''.
+
+SEC. 2. NATIONAL ACADEMIES STUDY ON PREVALENCE AND MORTALITY OF CANCER 
+              AMONG INDIVIDUALS WHO SERVED AS ACTIVE-DUTY NUCLEAR 
+              WEAPONS TECHNICIANS IN THE ARMED FORCES.
+
+    (a) Agreement.--
+            (1) In general.--Not later than 30 days after the date of 
+        the enactment of this Act, the Secretary of Veterans Affairs, 
+        in conjunction with the Secretary of Defense, shall seek to 
+        enter into an agreement with the National Academies of 
+        Sciences, Engineering, and Medicine (in this section referred 
+        to as the ``National Academies''), under which the National 
+        Academies shall conduct a study on the prevalence and mortality 
+        of cancers among covered individuals.
+            (2) Deadline.--
+                    (A) Date.--The Secretary of Veterans Affairs shall 
+                finalize the agreement under paragraph (1) by not later 
+                than 60 days after the date on which such Secretary 
+                enters negotiations with the National Academies with 
+                respect to such agreement.
+                    (B) Report; briefings.--If the Secretary of 
+                Veterans Affairs fails to satisfy the requirement under 
+                subparagraph (A), the Secretary shall--
+                            (i) submit to the Committees on Veterans' 
+                        Affairs of the Senate and the House of 
+                        Representatives a report that includes--
+                                    (I) an explanation of the reasons 
+                                the Secretary failed to satisfy such 
+                                requirement; and
+                                    (II) an estimate of the date on 
+                                which the Secretary will finalize the 
+                                agreement under paragraph (1); and
+                            (ii) not less frequently than once every 60 
+                        days after the date on which the Secretary 
+                        failed to satisfy such requirement, provide to 
+                        the Committees on Veterans' Affairs of the 
+                        Senate and the House of Representatives a 
+                        briefing on the progress of the Secretary 
+                        toward finalizing such agreement.
+    (b) Study.--The study required under subsection (a) shall--
+            (1) identify exposures associated with military occupations 
+        of covered individuals, including relating to chemicals, 
+        compounds, ionizing radiation, and other phenomena;
+            (2) review the literature to determine associations between 
+        exposures described in paragraph (1) and the incidence or 
+        prevalence of overall cancer morbidity, overall cancer 
+        mortality, and increased incidence or prevalence of--
+                    (A) each disease specified in subsection (c)(2) of 
+                section 1112 of title 38, United States Code; and
+                    (B) such other cancers as the Secretary of Veterans 
+                Affairs, in consultation with the National Academies, 
+                determines appropriate; and
+            (3) determine, to the extent possible, the prevalence of 
+        and mortality from the cancers specified in paragraph (2) among 
+        covered individuals by using available sources of data, which 
+        may include--
+                    (A) health care and other administrative databases 
+                of the Department of Veterans Affairs, the Department 
+                of Defense, and the military departments, respectively; 
+                and
+                    (B) the national death index maintained by the 
+                National Center for Health Statistics of the Centers 
+                for Disease Control and Prevention.
+    (c) Report.--At the conclusion of the study required under 
+subsection (a), the National Academies shall submit to the Secretary 
+and the Committees on Veterans' Affairs of the Senate and the House of 
+Representatives a report that includes the results of such study.
+    (d) Requests by the National Academies.--
+            (1) Right to request.--Under the agreement required by 
+        subsection (a), the National Academies shall have the right, 
+        subject to paragraph (4), to request from the Secretary of 
+        Defense such information as the National Academies determines 
+        necessary to complete the study required under such subsection, 
+        including--
+                    (A) personnel records;
+                    (B) unit and duty-station records;
+                    (C) operational records; and
+                    (D) radiation dose records (including records 
+                maintained on DD Form 1141 (or any successor form)).
+            (2) Provision of information.--Except as provided in 
+        paragraph (4) and to the extent consistent with the protection 
+        of classified information and other applicable laws, the 
+        Secretary of Defense shall furnish to the National Academies 
+        any information requested pursuant to paragraph (1) by not 
+        later than 120 days after the date on which the Secretary of 
+        Defense receives the request for such information.
+            (3) Classified information.--If the Secretary of Defense 
+        determines, with respect to an item of information requested 
+        pursuant to paragraph (1), that such item is classified, the 
+        Secretary of Defense shall furnish such information to the 
+        National Academies in a manner that protects the item from 
+        unauthorized disclosure, including by providing such item only 
+        to personnel of the National Academies who satisfy such 
+        criteria with respect to the protection of classified 
+        information as the Secretary of Defense determines appropriate.
+            (4) Information withheld for national security reasons.--If 
+        the Secretary of Defense determines, with respect to an item of 
+        information requested pursuant to paragraph (1), that 
+        furnishing such item to the National Academies, in whole or in 
+        part, would harm the national security of the United States, 
+        the Secretary of Defense shall, not later than 120 days after 
+        the date on which the Secretary of Defense receives the request 
+        for such item--
+                    (A) submit to the appropriate congressional 
+                committees a written notification that describes, to 
+                the extent practicable and consistent with the 
+                protection of classified information--
+                            (i) the item; and
+                            (ii) the basis for the determination that 
+                        furnishing such item would harm the national 
+                        security of the United States; and
+                    (B) provide to appropriate congressional 
+                committees, and the staff of such committees who 
+                possess the security clearance necessary to access the 
+                item of information at issue, an opportunity for a 
+                briefing with respect to such item.
+    (e) Specified Occupational Classifications.--As part of the 
+agreement required by subsection (a), the Secretary of Veterans 
+Affairs, in consultation with the Secretary of Defense, shall identify 
+military occupational specialties, ratings, Air Force specialty codes, 
+and other occupational classifications, the duties of which would make 
+an individual performing such duties a covered individual. Such 
+occupational classifications may include--
+            (1) the rating of--
+                    (A) Navy Nuclear Weaponsman (NW);
+                    (B) Gunner's Mate Technician (GMT); and
+                    (C) Weapons Technician (WT);
+            (2) the Air Force nuclear weapons specialty codes, 
+        including--
+                    (A) AF46350;
+                    (B) AF46370; and
+                    (C) successor codes in the AF463X0 and AF2W2X1 
+                series;
+            (3) the Army nuclear weapons maintenance military 
+        occupational specialties, including--
+                    (A) 55G;
+                    (B) 260A; and
+                    (C) 911A; and
+            (4) the Marine Corps nuclear weapons maintenance military 
+        occupational specialties.
+    (f) Definitions.--In this section:
+            (1) The term ``appropriate congressional committees'' 
+        means--
+                    (A) the Committees on Veterans' Affairs of the 
+                Senate and the House of Representatives;
+                    (B) the Committees on Armed Services of the Senate 
+                and the House of Representatives;
+                    (C) the Select Committee on Intelligence of the 
+                Senate; and
+                    (D) the Permanent Select Committee on Intelligence 
+                of the House of Representatives.
+            (2) The term ``covered individual'' means an individual who 
+        served on active duty in the Army, Navy, Air Force, or Marine 
+        Corps during the period beginning on January 1, 1945, and 
+        ending on December 31, 1991, whose duties required routine, 
+        hands-on direct physical contact with assembled or disassembled 
+        nuclear warheads, components, delivery system reentry vehicles, 
+        or associated nuclear materials.
+                                 <all>

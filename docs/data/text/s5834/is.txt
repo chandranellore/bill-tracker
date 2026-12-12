@@ -1,0 +1,320 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[S. 5834 Introduced in Senate (IS)]
+
+<DOC>
+
+
+
+
+
+
+119th CONGRESS
+  2d Session
+                                S. 5834
+
+  To amend the Public Health Service Act to require the Secretary of 
+ Health and Human Services to award grants to support rural and Tribal 
+       public health workforce pipelines, and for other purposes.
+
+
+_______________________________________________________________________
+
+
+                   IN THE SENATE OF THE UNITED STATES
+
+                            December 1, 2026
+
+ Mr. Heinrich introduced the following bill; which was read twice and 
+  referred to the Committee on Health, Education, Labor, and Pensions
+
+_______________________________________________________________________
+
+                                 A BILL
+
+
+ 
+  To amend the Public Health Service Act to require the Secretary of 
+ Health and Human Services to award grants to support rural and Tribal 
+       public health workforce pipelines, and for other purposes.
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Health Workforce Pipeline Act of 
+2026''.
+
+SEC. 2. RURAL AND TRIBAL PUBLIC HEALTH WORKFORCE PIPELINES.
+
+    Subpart 3 of part E of title VII of the Public Health Service Act 
+(42 U.S.C. 295f et seq.) is amended by adding at the end the following:
+
+``SEC. 779. RURAL AND TRIBAL PUBLIC HEALTH WORKFORCE PIPELINES.
+
+    ``(a) Grants.--Not later than 90 days after the date of enactment 
+of this section, the Secretary, acting through the Administrator of the 
+Health Resources and Services Administration, shall establish a grant 
+program under which the Secretary shall award grants to eligible 
+entities to support rural and Tribal public health workforce pipelines.
+    ``(b) Eligibility.--To be eligible to receive a grant under this 
+section, an entity shall be a partnership between--
+            ``(1) at least one entity that is--
+                    ``(A) a rural health care provider, such as--
+                            ``(i) a rural emergency hospital (as 
+                        defined in section 1861(kkk)(2) of the Social 
+                        Security Act);
+                            ``(ii) a critical access hospital (as 
+                        defined in section 1861(mm)(1) of such Act);
+                            ``(iii) a Federally qualified health center 
+                        (as defined in section 1861(aa)(4) of such 
+                        Act); or
+                            ``(iv) a rural health clinic (as defined in 
+                        section 1861(aa)(2) of such Act);
+                    ``(B) an Indian health program;
+                    ``(C) a certified community behavioral health 
+                clinic (as defined in section 1905(jj) of the Social 
+                Security Act) or a community mental health center (as 
+                defined in section 1861(ff)(3)(B) of the Social 
+                Security Act);
+                    ``(D) a subsection (d) hospital, as defined in 
+                section 1886(d)(1)(B) of the Social Security Act; or
+                    ``(E) a hospital that is owned and operated by a 
+                government entity; and
+            ``(2) at least one entity that is--
+                    ``(A) a Tribal College or University that is 
+                carrying out a program pursuant to a grant awarded 
+                under the Indian Health Care Improvement Act;
+                    ``(B) an institution of higher education (as 
+                defined in section 101(a) of the Higher Education Act 
+                of 1965), including a junior or community college (as 
+                defined in section 312(f) of such Act); or
+                    ``(C) an accredited osteopathic or allopathic 
+                medical school.
+    ``(c) Grant Term.--A grant awarded under this section--
+            ``(1) shall be for a period of not more than 5 years; and
+            ``(2) may be renewed for 1 or more additional periods of 
+        not more than 5 years.
+    ``(d) Uses of Grant Funds.--
+            ``(1) In general.--A recipient of a grant under this 
+        section shall use the grant funds to carry out 1 or more of the 
+        activities described in paragraphs (2) through (3).
+            ``(2) Academic-practice partnerships.--A recipient of a 
+        grant under this section may use the grant funds to place 
+        students, graduates, medical residents, and trainees in 
+        clinical or field practicum positions, including by--
+                    ``(A) supporting the recruitment, training, and 
+                compensation of preceptors and supervisors required for 
+                the clinical training of students, graduates, medical 
+                residents, and trainees;
+                    ``(B) developing health care provider pipeline 
+                programs to incentivize early commitment and priority 
+                placement in osteopathic or allopathic medical schools, 
+                including summer bridge programs, rural health 
+                internships to promote early exposure to the health 
+                professions, and early shadowing experiences;
+                    ``(C) developing interprofessional education and 
+                practice, which involves individuals from 2 or more 
+                health professions learning about, from, and with each 
+                other to enable effective collaboration;
+                    ``(D) facilitating behavioral health integration, 
+                resulting in a team of primary care and behavioral 
+                health clinicians working together for patients and 
+                their families;
+                    ``(E) developing innovative approaches to service 
+                delivery to improve health outcomes, including through 
+                team-based care involving at least 3 types of health 
+                providers with a shared responsibility for a patient or 
+                group of patients, the families of patients, or 
+                communities;
+                    ``(F) providing stipends to advance rural and 
+                Tribal health placements by covering the cost of 
+                transportation, housing, technology supports, or other 
+                supports as determined by the Secretary; or
+                    ``(G) any other activity determined appropriate by 
+                the Secretary for assisting with the placement of 
+                students, graduates, medical residents, and trainees in 
+                clinical or field practicum positions.
+            ``(3) Innovation in health workforce education and 
+        practice.--A recipient of a grant under this section may use 
+        the grant funds--
+                    ``(A) to purchase necessary medical equipment to 
+                enhance academic and practice-based clinical training 
+                of students, graduates, medical residents, and 
+                trainees;
+                    ``(B) to support innovative simulation-based 
+                training, including the use of high-fidelity 
+                mannequins, virtual reality environments, standardized 
+                simulated patients, hybrid simulations, and artificial 
+                intelligence-enabled tools;
+                    ``(C) to support virtual precepting, allowing 
+                qualified preceptors to use technology to remotely 
+                supervise students, graduates, medical residents, and 
+                trainees; or
+                    ``(D) for any other activity determined appropriate 
+                by the Secretary for supporting innovation in health 
+                workforce education and practice.
+            ``(4) Prohibited uses of funds.--A recipient of a grant 
+        under this section may not use the grant funds to support any 
+        of the following:
+                    ``(A) Tuition assistance or loan repayment, 
+                including payment of tuition, student loan forgiveness, 
+                or individual scholarship awards.
+                    ``(B) Standalone academic coursework, including 
+                funding for classroom-based instruction, curricula 
+                development, or degree programs, that is not directly 
+                tied to health care provider-partnered clinical or 
+                experiential training activities.
+                    ``(C) Unrelated institutional overhead, including 
+                indirect costs unrelated to the planning, delivery, or 
+                oversight of grant activities.
+                    ``(D) Construction or major capital projects, 
+                including renovation or real property acquisition.
+                    ``(E) Duplicative program expenses, including 
+                activities that are substantially similar to activities 
+                supported by other Federal funding received by the 
+                grant recipient, unless such expenses are used to 
+                expand geographic reach or community partnerships.
+    ``(e) Requirements for Grant Recipients.--
+            ``(1) Geographic location of activities.--A recipient of a 
+        grant under this section shall carry out grant activities in, 
+        or that directly serve, communities located--
+                    ``(A) in rural areas, as defined by the Health 
+                Resources and Services Administration;
+                    ``(B) on Tribal land;
+                    ``(C) in a service area of the Indian Health 
+                Service; or
+                    ``(D) in an area served by an Indian health 
+                program.
+            ``(2) Academic-practice partnerships.--
+                    ``(A) In general.--A recipient of a grant under 
+                this section shall provide to the Secretary 
+                documentation of a formal agreement establishing the 
+                partnership required under subsection (b).
+                    ``(B) Requirements for agreements.--An agreement 
+                under subparagraph (A) shall describe--
+                            ``(i) the shared roles and responsibilities 
+                        in the planning and implementation of grant 
+                        activities;
+                            ``(ii) the process for placement of 
+                        students, graduates, medical residents, and 
+                        trainees in clinical or field practicum 
+                        positions; and
+                            ``(iii) how the program will address health 
+                        workforce shortages in the area to be served 
+                        using the grant.
+                    ``(C) Rule of construction.--Nothing in this 
+                section shall be construed to prohibit a partnership 
+                described in subsection (b) consisting of an 
+                institution described in subsection (b)(2) and an 
+                entity described in subsection (b)(1) that is 
+                affiliated with the institution, such as a teaching 
+                hospital or clinic.
+            ``(3) Matching requirements.--
+                    ``(A) In general.--As a condition of receiving a 
+                grant under this section, an eligible entity shall 
+                contribute non-Federal funds in an amount equal to not 
+                less than 10 percent of the total cost of the 
+                activities to be carried out with the grant.
+                    ``(B) Form of contributions.--Contributions under 
+                subparagraph (A) may be provided in cash or in-kind, 
+                including the value of personnel, services, equipment, 
+                or facilities provided without charge.
+                    ``(C) Waiver for tribal partnerships.--Subparagraph 
+                (A) shall not apply to any eligible entity that is a 
+                Tribal partnership.
+    ``(f) Grant Distribution.--In awarding grants under this section 
+for a fiscal year out of amounts made available under subsection (j), 
+the Secretary shall ensure that--
+            ``(1) not less than 60 percent of grant funds are awarded 
+        to eligible entities that serve health professional shortage 
+        areas designated under section 332 that are rural areas or 
+        areas serving a Tribal community;
+            ``(2) not less than 25 percent of grant funds are awarded 
+        to eligible entities that are Tribal partnerships;
+            ``(3) not more than 10 percent of grant funds are awarded 
+        to eligible entities that serve rural-adjacent or partially-
+        designated rural areas, on the condition that such areas 
+        demonstrate persistent workforce shortages and a lack of local 
+        training capacity; and
+            ``(4) not more than 5 percent of grant funds are awarded to 
+        multijurisdictional, statewide, or cross-regional partnerships 
+        of eligible entities, on the condition that each such 
+        partnership demonstrates a plan for long-term, field-based 
+        health workforce placement or retention.
+    ``(g) Cooperative Agreements Permitted.--The Secretary may enter 
+into cooperative agreements or contracts with area health education 
+centers, or Indian health programs, to support implementation of the 
+grant program established under this section or outreach or technical 
+assistance relating to such program.
+    ``(h) Reporting and Evaluation.--
+            ``(1) Annual grant recipient reports.--
+                    ``(A) In general.--Except as provided in 
+                subparagraph (B), each recipient of a grant under this 
+                section shall submit to the Secretary an annual report, 
+                for each year for which the recipient received the 
+                grant funds, containing information determined relevant 
+                by the Secretary for the recipient, including--
+                            ``(i) the number and demographic 
+                        characteristics of participants engaged in 
+                        activities funded under the grant, 
+                        disaggregated by activity type;
+                            ``(ii) the degree and license type of 
+                        health and allied health professions 
+                        represented; and
+                            ``(iii) a summary of program outcomes.
+                    ``(B) Reporting flexibility for tribal 
+                partnerships.--
+                            ``(i) In general.--The Secretary shall 
+                        establish a streamlined reporting process for 
+                        Tribal partnerships that receive a grant under 
+                        this section, based on an individualized needs 
+                        assessment conducted by the Secretary.
+                            ``(ii) Requirement.--The process 
+                        established under clause (i) shall--
+                                    ``(I) allow a Tribal partnership to 
+                                submit reports required under 
+                                subparagraph (A) with flexibilities 
+                                based on the capacity of such recipient 
+                                as determined by the Secretary;
+                                    ``(II) provide technical assistance 
+                                to Tribal partnerships for purposes of 
+                                complying with subparagraph (A); and
+                                    ``(III) include any other 
+                                accommodations for Tribal partnerships 
+                                that the Secretary determines 
+                                appropriate.
+            ``(2) GAO evaluation and report.--Not later than 4 years 
+        after the date of enactment of the Health Workforce Pipeline 
+        Act of 2026, the Comptroller General of the United States shall 
+        submit to the Committee on Health, Education, Labor, and 
+        Pensions of the Senate and the Committee on Energy and Commerce 
+        of the House of Representatives a report that evaluates the 
+        implementation and effectiveness of the grant program 
+        established under this section, including--
+                    ``(A) a description of the number, type, and 
+                geographic distribution of grantees;
+                    ``(B) the extent to which participants entered and 
+                remained in rural or Tribal health care practice;
+                    ``(C) an assessment of the administration and 
+                oversight of such grant program by the Secretary; and
+                    ``(D) recommendations for how to improve the goals 
+                and intent of such grant program.
+    ``(i) Definitions.--In this section:
+            ``(1) Indian health program.--The term `Indian health 
+        program' has the meaning given such term in section 4 of the 
+        Indian Health Care Improvement Act.
+            ``(2) Tribal college or university.--The term `Tribal 
+        College or University' has the meaning given such term in 
+        section 316(b) of the Higher Education Act of 1965.
+            ``(3) Tribal partnership.--The term `Tribal partnership' 
+        means a partnership described in subsection (b) that includes 
+        at least one entity that is an entity described in subsection 
+        (b)(1)(B) or subsection (b)(2)(A).
+    ``(j) Authorization of Appropriations.--There is authorized to be 
+appropriated to carry out this section such sums as may be necessary 
+for each of fiscal years 2027 through 2031, to remain available until 
+expended.''.
+                                 <all>

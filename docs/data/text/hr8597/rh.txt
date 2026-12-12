@@ -1,0 +1,167 @@
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[H.R. 8597 Reported in House (RH)]
+
+<DOC>
+
+
+
+
+
+                                                 Union Calendar No. 795
+119th CONGRESS
+  2d Session
+                                H. R. 8597
+
+                          [Report No. 119-907]
+
+To require the Administrator of the Federal Aviation Administration to 
+acquire and install certified airborne position reference tools at air 
+            traffic control towers, and for other purposes.
+
+
+_______________________________________________________________________
+
+
+                    IN THE HOUSE OF REPRESENTATIVES
+
+                             April 30, 2026
+
+Mr. Begich (for himself, Ms. Gillen, and Ms. King-Hinds) introduced the 
+ following bill; which was referred to the Committee on Transportation 
+                           and Infrastructure
+
+                            December 8, 2026
+
+                     Additional sponsor: Mr. Nehls
+
+                            December 8, 2026
+
+Reported with amendments, committed to the Committee of the Whole House 
+          on the State of the Union, and ordered to be printed
+ [Strike out all after the enacting clause and insert the part printed 
+                               in italic]
+ [For text of introduced bill, see copy of bill as introduced on April 
+                               30, 2026]
+
+
+_______________________________________________________________________
+
+                                 A BILL
+
+
+ 
+To require the Administrator of the Federal Aviation Administration to 
+acquire and install certified airborne position reference tools at air 
+            traffic control towers, and for other purposes.
+
+
+ 
+
+
+    Be it enacted by the Senate and House of Representatives of the 
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Air Traffic Situational Awareness 
+Enhancement Act''.
+
+SEC. 2. IMPROVEMENTS TO AIR TRAFFIC SITUATIONAL AWARENESS.
+
+    (a) Airborne Position Reference Tool Installation.--Not later than 
+2 years after the date of enactment of this section, the Administrator 
+of the Federal Aviation Administration shall acquire and install 
+approved Airborne Position Reference Tools at air traffic control 
+towers of the Federal Aviation Administration that are--
+            (1) operating under contract with the Federal Aviation 
+        Administration pursuant to section 47124 of title 49, United 
+        States Code; and
+            (2) not equipped with Standard Terminal Automation 
+        Replacement Systems or other situational awareness tools.
+    (b) Standard Terminal Automation Replacement System Installation 
+and Maintenance.--Section 47124(f)(2) of title 49, United States Code, 
+is amended to read as follows:
+            ``(2) Installation and maintenance.--For any tower operated 
+        under the Contract Tower Program that is not equipped with 
+        Standard Terminal Automation Replacement Systems or other 
+        situational awareness tools as of the date of enactment of the 
+        Air Traffic Situational Awareness Enhancement Act, not later 
+        than 2 years after such date, the Secretary shall purchase a 
+        Standard Terminal Automation Replacement System, or any 
+        approved system intended to enhance controller situational 
+        awareness and assist controllers in visually locating aircraft, 
+        such as Airborne Position Reference Tools, and install and 
+        maintain such system using services directly from an original 
+        equipment manufacturer or services of the Federal Aviation 
+        Administration.''.
+    (c) Standard Terminal Automation Replacement System Funding.--
+Section 47124(f)(3) of title 49, United States Code, is amended--
+            (1) in subparagraph (C), by inserting ``and'' after the 
+        semicolon; and
+            (2) by striking subparagraphs (D) through (E) and inserting 
+        the following:
+                    ``(D) may add Standard Terminal Automation 
+                Replacement System equipment or any approved 
+                situational awareness system, including Airborne 
+                Position Reference Tools, to the minimum level of 
+                equipage necessary for Federal contract towers to 
+                perform the function of such towers, as applicable.''.
+    (d) Retroactivity.--Notwithstanding any other provision of law, the 
+Secretary of Transportation shall provide to any airport sponsor or air 
+traffic control tower described in subsection (a)--
+            (1) reimbursement for any approved situational awareness 
+        system (including Airborne Position Reference Tools in 
+        accordance with subsection (a)) that was independently acquired 
+        and installed prior to the date on which the Administrator 
+        installs any such system under subsection (a);
+            (2) reimbursement or retroactive grant funding in 
+        accordance with section 47124(b) of title 49, United States 
+        Code, for any approved situational awareness system (including 
+        a Standard Terminal Automation Replacement System) that was 
+        independently acquired and installed prior to the effective 
+        date of the amendments made by subsection (b); or
+            (3) credit for any approved situational awareness system 
+        (including Airborne Position Reference Tools in accordance with 
+        subsection (a)) that was independently acquired and installed 
+        prior to the date of enactment of this Act toward the non-
+        Federal share of any allowable project costs in section 47109 
+        of title 49, United States Code.
+    (e) Authorized Expenditures for Air Navigation Facilities and 
+Equipment.--Section 48101(c) of title 49, United States Code, is 
+amended by adding at the end the following new paragraph:
+            ``(10) The acquisition, installation, and annual operating 
+        expenses of certified Airborne Position Reference Tools at air 
+        traffic control towers that are operating under contract with 
+        the Federal Aviation Administration under section 47124 and are 
+        not equipped with Standard Terminal Automation Replacement 
+        Systems or other situational awareness tools.''.
+            Amend the title so as to read: ``A bill to require the 
+        Administrator of the Federal Aviation Administration to acquire 
+        and install approved airborne position reference tools at 
+        certain air traffic control towers, and for other purposes.''.
+                                                 Union Calendar No. 795
+
+119th CONGRESS
+
+  2d Session
+
+                               H. R. 8597
+
+                          [Report No. 119-907]
+
+_______________________________________________________________________
+
+                                 A BILL
+
+To require the Administrator of the Federal Aviation Administration to 
+acquire and install certified airborne position reference tools at air 
+            traffic control towers, and for other purposes.
+
+_______________________________________________________________________
+
+                            December 8, 2026
+
+Reported with amendments, committed to the Committee of the Whole House 
+          on the State of the Union, and ordered to be printed

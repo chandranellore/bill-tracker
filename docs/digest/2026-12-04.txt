@@ -1,0 +1,142 @@
+JAYANAS Bill Tracker daily digest, Friday, December 04, 2026
+Official actions dated 2026-12-03 to 2026-12-03
+
+BUDGET AND APPROPRIATIONS
+  No new action.
+
+PASSED, FAILED OR SENT TO THE PRESIDENT
+- H.R. 4624 Muhammad Ali American Boxing Revival Act of 2026
+  2026-12-03: Presented to President.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr4624
+- H.R. 2347 Bipartisan American Affordability and Jobs Act of 2026
+  2026-12-03: Became Public Law No: 119-155.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr2347
+- H.R. 2347 Bipartisan American Affordability and Jobs Act of 2026
+  2026-12-03: Signed by President.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr2347
+- H.R. 2347 Bipartisan American Affordability and Jobs Act of 2026
+  2026-12-03: Presented to President.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr2347
+- S. 388 Promoting Resilient Buildings Act
+  2026-12-03: Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6002; text of amendment in the nature of a substitute: CR S6002)
+  https://chandranellore.github.io/bill-tracker/#/bill/s388
+- S. 388 Promoting Resilient Buildings Act
+  2026-12-03: Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+  https://chandranellore.github.io/bill-tracker/#/bill/s388
+- S. 5848 A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made b
+  2026-12-03: Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.
+  https://chandranellore.github.io/bill-tracker/#/bill/s5848
+- H.R. 1493 Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026
+  2026-12-03: Passed Senate with an amendment by Unanimous Consent.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr1493
+- H.R. 2001 Action for Dental Health Act
+  2026-12-03: Passed Senate with an amendment by Unanimous Consent.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr2001
+- H.R. 8463 Pre-Payment Fraud Prevention and Treasury Data Access Act
+  2026-12-03: Passed Senate with an amendment by Unanimous Consent.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr8463
+- H.R. 2913 Ukraine Support Act
+  2026-12-03: Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5932)
+  https://chandranellore.github.io/bill-tracker/#/bill/hr2913
+- H.R. 3495 Direct Seller and Real Estate Agent Harmonization Act
+  2026-12-03: Motion to reconsider laid on the table Agreed to without objection.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr3495
+- H.R. 3495 Direct Seller and Real Estate Agent Harmonization Act
+  2026-12-03: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)
+  https://chandranellore.github.io/bill-tracker/#/bill/hr3495
+- H.R. 3495 Direct Seller and Real Estate Agent Harmonization Act
+  2026-12-03: Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)
+  https://chandranellore.github.io/bill-tracker/#/bill/hr3495
+- H.J.Res. 210 Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Env
+  2026-12-03: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939)
+  https://chandranellore.github.io/bill-tracker/#/bill/hjres210
+- H.J.Res. 210 Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Env
+  2026-12-03: Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288.
+  https://chandranellore.github.io/bill-tracker/#/bill/hjres210
+
+ROLL-CALL VOTES
+- House: On Passage: H R 3495 Passed (237-180)
+- Senate: On the Cloture Motion: SRES979 Cloture Motion Agreed to (51-36)
+- Senate: On the Motion to Proceed: SJRES204 Motion to Proceed Rejected (36-51)
+- Senate: On the Joint Resolution: HJRES213 Joint Resolution Passed (50-39)
+- Senate: On the Motion to Proceed: SJRES210 Motion to Proceed Agreed to (51-46)
+- Senate: On the Motion to Table: SJRES210 Motion to Table Agreed to (52-45)
+- Senate: On the Joint Resolution: HJRES210 Joint Resolution Passed (51-46)
+
+ENERGY AND MINERALS LEGISLATION
+- H.J.Res. 210 Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Env
+  2026-12-03: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939)
+  https://chandranellore.github.io/bill-tracker/#/bill/hjres210
+- H.J.Res. 210 Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Env
+  2026-12-03: Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288.
+  https://chandranellore.github.io/bill-tracker/#/bill/hjres210
+- S.J.Res. 204 A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule s
+  2026-12-03: Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 36 - 51. Record Vote Number: 292.
+  https://chandranellore.github.io/bill-tracker/#/bill/sjres204
+- S.J.Res. 209 A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule s
+  2026-12-03: Indefinitely postponed by Senate by Unanimous Consent.
+  https://chandranellore.github.io/bill-tracker/#/bill/sjres209
+- S.J.Res. 209 A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule s
+  2026-12-03: Considered by Senate. (consideration: CR S5936-5939)
+  https://chandranellore.github.io/bill-tracker/#/bill/sjres209
+- H.R. 7257 SECURE Grid Act
+  2026-12-03: Placed on Senate Legislative Calendar under General Orders. Calendar No. 768.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr7257
+- H.R. 7257 SECURE Grid Act
+  2026-12-03: Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr7257
+- S. 1433 Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026
+  2026-12-03: Held at the desk.
+  https://chandranellore.github.io/bill-tracker/#/bill/s1433
+- S. 1433 Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026
+  2026-12-03: Received in the House.
+  https://chandranellore.github.io/bill-tracker/#/bill/s1433
+- S. 1433 Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026
+  2026-12-03: Message on Senate action sent to the House.
+  https://chandranellore.github.io/bill-tracker/#/bill/s1433
+
+FEDERAL REGISTER
+- Notice: Foreign Endangered Species; Receipt of Permit Applications
+  https://www.federalregister.gov/documents/2026/12/03/2026-24572/foreign-endangered-species-receipt-of-permit-applications
+- Notice: Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; DOI Generic Clearance for Crowdsourcing and Citizen Scien
+  https://www.federalregister.gov/documents/2026/12/03/2026-24552/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for
+- Notice: Filing of Plat of Survey, Wisconsin; Stay Lifted
+  https://www.federalregister.gov/documents/2026/12/03/2026-24534/filing-of-plat-of-survey-wisconsin-stay-lifted
+- Notice: Filing of Plat of Survey; Iowa
+  https://www.federalregister.gov/documents/2026/12/03/2026-24533/filing-of-plat-of-survey-iowa
+- Notice: Direct Sale of Public Land for Affordable Housing Purposes in the City of Las Vegas, Nevada
+  https://www.federalregister.gov/documents/2026/12/03/2026-24524/direct-sale-of-public-land-for-affordable-housing-purposes-in-the-city-of-las-vegas-nevada
+- Notice: Second Call for Nominations for Resource Advisory Councils
+  https://www.federalregister.gov/documents/2026/12/03/2026-24514/second-call-for-nominations-for-resource-advisory-councils
+- Notice: Second Call for Nominations for Site-Specific Advisory Councils
+  https://www.federalregister.gov/documents/2026/12/03/2026-24513/second-call-for-nominations-for-site-specific-advisory-councils
+- Notice: National Register of Historic Places; Notification of Pending Nominations and Related Actions
+  https://www.federalregister.gov/documents/2026/12/03/2026-24484/national-register-of-historic-places-notification-of-pending-nominations-and-related-actions
+- Notice: National Register of Historic Places; Notification of Pending Nominations and Related Actions
+  https://www.federalregister.gov/documents/2026/12/03/2026-24483/national-register-of-historic-places-notification-of-pending-nominations-and-related-actions
+- Notice: Draft Environmental Impact Statement for Rat Eradication From Four Uninhabited Aleutian Islands, Alaska
+  https://www.federalregister.gov/documents/2026/12/03/2026-24474/draft-environmental-impact-statement-for-rat-eradication-from-four-uninhabited-aleutian-islands
+- Notice: Minerals Management: Annual Adjustment of Cost Recovery Fees
+  https://www.federalregister.gov/documents/2026/12/03/2026-24443/minerals-management-annual-adjustment-of-cost-recovery-fees
+- Notice: WBI Energy Transmission, Inc.; Notice of Application and Establishing Intervention Deadline
+  https://www.federalregister.gov/documents/2026/12/03/2026-24521/wbi-energy-transmission-inc-notice-of-application-and-establishing-intervention-deadline
+- Notice: Southern Natural Gas Company, L.L.C.; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline
+  https://www.federalregister.gov/documents/2026/12/03/2026-24520/southern-natural-gas-company-llc-notice-of-request-under-blanket-authorization-and-establishing
+- Notice: City of Vidalia, Louisiana, and Catalyst Old River Hydroelectric Limited Partnership; Notice of Intent To File License Application, Filing of Pre-Application Document (PAD), Commen
+  https://www.federalregister.gov/documents/2026/12/03/2026-24519/city-of-vidalia-louisiana-and-catalyst-old-river-hydroelectric-limited-partnership-notice-of-intent
+- Notice: Combined Notice of Filings
+  https://www.federalregister.gov/documents/2026/12/03/2026-24510/combined-notice-of-filings
+- Notice: Combined Notice of Filings #1
+  https://www.federalregister.gov/documents/2026/12/03/2026-24509/combined-notice-of-filings-1
+- Notice: Agency Information Collection Extension
+  https://www.federalregister.gov/documents/2026/12/03/2026-24504/agency-information-collection-extension
+- Notice: Notice of Atomic Safety and Licensing Board Reconstitution: Powertech (USA) Inc. (Dewey-Burdock In Situ Uranium Recovery Facility)
+  https://www.federalregister.gov/documents/2026/12/03/2026-24536/notice-of-atomic-safety-and-licensing-board-reconstitution-powertech-usa-inc-dewey-burdock-in-situ
+- Notice: Duke Energy Carolinas, LLC; Catawba Nuclear Station, Unit 2; Exemption
+  https://www.federalregister.gov/documents/2026/12/03/2026-24481/duke-energy-carolinas-llc-catawba-nuclear-station-unit-2-exemption
+- Notice: Information Collection: NRC Form 536, Operator Licensing Examination Data
+  https://www.federalregister.gov/documents/2026/12/03/2026-24480/information-collection-nrc-form-536-operator-licensing-examination-data
+- Notice: Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; For-Hire Telephone Survey
+  https://www.federalregister.gov/documents/2026/12/03/2026-24502/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for
+- Notice: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess
+  https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301

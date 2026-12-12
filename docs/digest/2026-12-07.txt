@@ -1,0 +1,53 @@
+JAYANAS Bill Tracker daily digest, Monday, December 07, 2026
+Official actions dated 2026-12-04 to 2026-12-06
+
+BUDGET AND APPROPRIATIONS
+  No new action.
+
+PASSED, FAILED OR SENT TO THE PRESIDENT
+- H.R. 1155 Recovery of Stolen Checks Act
+  2026-12-04: Presented to President.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr1155
+- H.R. 185 Epstein Files Transparency Act II
+  2026-12-04: Presented to President.
+  https://chandranellore.github.io/bill-tracker/#/bill/hr185
+
+ROLL-CALL VOTES
+  No new action.
+
+ENERGY AND MINERALS LEGISLATION
+  No new action.
+
+FEDERAL REGISTER
+- Rule: Interior Priorities and Allocation System
+  https://www.federalregister.gov/documents/2026/12/04/2026-24642/interior-priorities-and-allocation-system
+- Rule: AP1000 Design Certification Renewal; Withdrawal
+  https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal
+- Rule: Exemptions From Materials Licensing
+  https://www.federalregister.gov/documents/2026/12/04/2026-24612/exemptions-from-materials-licensing
+- Notice: National Register of Historic Places; Notification of Pending Nominations and Related Actions
+  https://www.federalregister.gov/documents/2026/12/04/2026-24587/national-register-of-historic-places-notification-of-pending-nominations-and-related-actions
+- Notice: Endangered Species; Issuance of Permits
+  https://www.federalregister.gov/documents/2026/12/04/2026-24575/endangered-species-issuance-of-permits
+- Notice: Foreign Endangered Species; Receipt of Permit Application
+  https://www.federalregister.gov/documents/2026/12/04/2026-24573/foreign-endangered-species-receipt-of-permit-application
+- Notice: BOST3 Hydroelectric LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests
+  https://www.federalregister.gov/documents/2026/12/04/2026-24652/bost3-hydroelectric-llc-notice-of-request-for-extension-of-time-to-commence-and-complete
+- Notice: Alaska Energy Authority; Notice Reopening Solicitation for Recommendations and Terms and Conditions for Application for Non-Capacity Amendment of License
+  https://www.federalregister.gov/documents/2026/12/04/2026-24651/alaska-energy-authority-notice-reopening-solicitation-for-recommendations-and-terms-and-conditions
+- Notice: Records Governing Off-the-Record Communications
+  https://www.federalregister.gov/documents/2026/12/04/2026-24649/records-governing-off-the-record-communications
+- Notice: Filing Process and Data Collection for the Electric Quarterly Report; Notice of Xbrl-Csv Instructional Webinar
+  https://www.federalregister.gov/documents/2026/12/04/2026-24648/filing-process-and-data-collection-for-the-electric-quarterly-report-notice-of-xbrl-csv
+- Notice: Montana-Dakota Utilities Co.; Notice of Institution of Section 206 Proceeding and Refund Effective Date
+  https://www.federalregister.gov/documents/2026/12/04/2026-24647/montana-dakota-utilities-co-notice-of-institution-of-section-206-proceeding-and-refund-effective
+- Notice: Black Hills Power, Inc.; Notice of Institution of Section 206 Proceeding and Refund Effective Date
+  https://www.federalregister.gov/documents/2026/12/04/2026-24646/black-hills-power-inc-notice-of-institution-of-section-206-proceeding-and-refund-effective-date
+- Notice: Combined Notice of Filings
+  https://www.federalregister.gov/documents/2026/12/04/2026-24645/combined-notice-of-filings
+- Notice: Combined Notice of Filings #1
+  https://www.federalregister.gov/documents/2026/12/04/2026-24644/combined-notice-of-filings-1
+- Notice: Homestake Mining Company of California; Establishment of Atomic Safety and Licensing Board
+  https://www.federalregister.gov/documents/2026/12/04/2026-24582/homestake-mining-company-of-california-establishment-of-atomic-safety-and-licensing-board
+- Notice: Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Marine Mammal Health Monitoring and Anal
+  https://www.federalregister.gov/documents/2026/12/04/2026-24625/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for
